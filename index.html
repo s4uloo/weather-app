@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Previsão do tempo </title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="caixa-maior">
+  <div class="input-botao">
+    <input class="input-cidade" placeholder="Digite o nome da cidade">
+    <button id="buscar"><img src="https://www.svgrepo.com/show/488200/find.svg" alt="Buscar"></button>
+  </div>
+
+  <div class="caixa-media">
+    <h2 class="cidade">Tempo em —</h2>
+    <p class="temp">--°C</p>
+    <div class="caixa-menor">
+      <img class="icone" src="https://openweathermap.org/img/wn/04n.png" alt="Ícone do tempo">
+      <p class="descricao">—</p>
+    </div>
+    <p class="umidade">Umidade: --%</p>
+    <div class="loader"></div>
+    <p class="mensagem"></p>
+  </div>
+
+  <div id="historico"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
